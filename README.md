@@ -1,3 +1,11 @@
-# Date-Time-Picker-Project
+# React Date & Time Picker
 
-![Date-Time-Picker-Project](Date-Time-Picker.gif)
+A responsive date and time selection interface built with React.
+
+## Tech Stack
+
+- JavaScript, CSS3, React
+
+## Preview
+
+![React Date & Time Picker Preview](Date-Time-Picker.gif)
